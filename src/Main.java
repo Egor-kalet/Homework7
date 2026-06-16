@@ -66,6 +66,7 @@ public class Main {
         while (true){
             total4 = total4 + 15000;
             month++;
+
             if (month % 6 == 0){
                 total4 = total4 + (total4 * 0.07);
             }
